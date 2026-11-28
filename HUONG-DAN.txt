@@ -1,0 +1,10 @@
+BÀI GIẢNG: Kim – Kiều gặp gỡ · Tiết 1
+Tạo bằng BAL E-Learning – BAL DIGITECH
+
+Gói này chạy ĐỘC LẬP: đã chứa đủ hình ảnh, âm thanh, video, trò chơi và phông chữ.
+Không cần phần mềm BAL E-Learning, không cần Internet (trừ video YouTube nếu có).
+
+Cách dùng:
+1. Giải nén toàn bộ thư mục.
+2. Mở file index.html bằng trình duyệt (Chrome, Edge, Cốc Cốc...).
+3. Muốn đưa lên mạng: tải cả thư mục lên hosting, đường dẫn là .../index.html
